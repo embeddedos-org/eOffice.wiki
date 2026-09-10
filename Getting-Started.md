@@ -2,7 +2,7 @@
 
 ## Repository purpose
 
-eOffice â€” Open-Source Office Suite
+eOffice — Open-Source Office Suite
 
 ## First steps
 

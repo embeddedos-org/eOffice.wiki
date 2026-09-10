@@ -1,6 +1,6 @@
 # eOffice
 
-eOffice â€” Open-Source Office Suite
+eOffice — Open-Source Office Suite
 
 This wiki is a maintained navigation layer for [embeddedos-org/eOffice](https://github.com/embeddedos-org/eOffice). Source files on the `master` default branch remain authoritative for code, commands, policies, and release behavior.
 

@@ -2,7 +2,7 @@
 
 ## What is `eOffice`?
 
-eOffice â€” Open-Source Office Suite
+eOffice — Open-Source Office Suite
 
 ## Which branch does this wiki describe?
 
